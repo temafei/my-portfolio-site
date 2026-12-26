@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Сайт СКАЛА_БАНК | Тимофей Мамарасулов</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/case-skala.css?v=6" />
+</head>
+<body class="case-page">
+
+  <!-- верхняя навигация -->
+<header class="case-nav">
+  <a href="index.html" class="case-nav__btn">← К главной</a>
+  <a href="aegis-web.html" class="case-nav__btn">Дальше →</a>
+</header>
+
+  <main class="wrap">
+
+    <!-- 1. Обложка -->
+    <section class="case-hero">
+      <h1>Сайт СКАЛА_БАНК</h1>
+      <figure class="case-cover">
+        <img src="assets\Обложки\Обложка_Скала_Банк.png"
+             alt="Обложка кейса СКАЛА_БАНК: дебетовая карта с кешбэком до 10%"
+             width="1200" height="1500" loading="eager" decoding="async" />
+      </figure>
+    </section>
+
+    <!-- 2. Продуктовая проблема -->
+    <section class="case-center-section" id="problem">
+      <h2>Продуктовая проблема</h2>
+      <p>
+        Старый сайт «Скала Банка» не помогал пользователю быстро понять выгоду дебетовой карты
+        и дойти до заявки. Из-за слабой визуальной иерархии, размытых цветовых акцентов
+        и перегруженных текстов ключевое предложение терялось, а процесс знакомства с продуктом
+        требовал лишних усилий — это снижало доверие и отталкивало часть аудитории ещё до оформления.
+      </p>
+      <figure class="case-figure case-figure--problem">
+        <img src="assets\Обложки\Gemini_Generated_Image_f4da25835aa62592-no-bg-preview (carve.photos) 1.png"
+             alt="Дебетовая карта СКАЛА_БАНК с кешбэком до 10%"
+             width="2560" height="1600" loading="lazy" decoding="async" />
+      </figure>
+    </section>
+
+    <!-- 3. Процесс реализации -->
+    <section class="process-section" id="process">
+      <h2>Процесс реализации</h2>
+
+      <div class="process-grid">
+        <article class="process-card">
+          <div class="process-card__num">01</div>
+          <h3>Синхронизация оффера</h3>
+          <p>Свели формулировки первого экрана, карты и категорий к единому потолку «до 10 %», чтобы обещания не расходились с условиями.</p>
+        </article>
+
+        <article class="process-card process-card--accent">
+          <div class="process-card__num">02</div>
+          <h3>Архитектура и ритм</h3>
+          <p>Сгладили переход от тёмного героя с красным CTA к светлым блокам и удержали фокус на сценарии оформления карты.</p>
+        </article>
+
+        <article class="process-card process-card--accent process-card--wide">
+          <div class="process-card__num">03</div>
+          <h3>3D-система и первый экран</h3>
+          <p>Собрали визуальный якорь на тёмной базе и красных акцентах: карта «МИР», предметное окружение (АЗС, быт, здоровье, хобби) и три карточки выгод сразу задают характер продукта.</p>
+        </article>
+
+        <article class="process-card">
+          <div class="process-card__num">04</div>
+          <h3>Логика выбора категорий</h3>
+          <p>Переупаковали сетку 3×3 с процентами и иконками так, чтобы лимит «4 из 9», состояния выбора и кнопка «Оформить карту» считывались без лишнего чтения.</p>
+        </article>
+
+        <article class="process-card process-card--accent">
+          <div class="process-card__num">05</div>
+          <h3>Заявка, FAQ и навигация</h3>
+          <p>Облегчили форму с прогресс-баром (1 из 2, 50 %) и блоком безопасности, развели согласия и сгруппировали вопросы/разделы внизу.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Сценарий без трения -->
+    <section class="scenario-section" id="scenario">
+      <h2>Сценарий без трения: от кешбэка до заявки</h2>
+      <p class="scenario-subtitle">
+        — Пересобрали путь клиента так, чтобы ключевые условия считывались с первого экрана,
+        выбор категорий работал как понятный инструмент, а форма заявки и вопросы не тормозили
+        оформление карты.
+      </p>
+      <figure class="case-figure">
+        <img src="assets\Skala.bank\3.png"
+             alt="Сценарий без трения: от кешбэка до заявки"
+             width="2560" height="5400" loading="lazy" decoding="async" />
+      </figure>
+    </section>
+
+    <!-- 5. Система, которая держит продукт -->
+    <section class="system-section" id="system">
+      <h2>Система, которая держит продукт</h2>
+      <p class="system-subtitle">
+        Собрали единый UI Kit и логику состояний для «Скала Банка», чтобы интерфейсы
+        оставались предсказуемыми и масштабировались без пересборки макета.
+      </p>
+
+      <div class="system-layout">
+
+        <article class="system-card system-card--01">
+          <div class="system-card__num">01</div>
+          <h3>Иерархия и ритм:</h3>
+          <p>Развели цветовые токены, типографику и акценты так, чтобы главный оффер, кнопки и сценарии читались с первого взгляда.</p>
+        </article>
+
+        <article class="system-card system-card--02">
+          <div class="system-card__num">02</div>
+          <h3>Наглядные категории:</h3>
+          <p>Свели 9 направлений кешбэка в аккуратные карточки с процентами, иконками, чтобы условия считывались без лишнего чтения.</p>
+        </article>
+
+        <figure class="system-kit">
+          <img src="assets\Skala.bank\Frame 5528.png"
+               alt="UI Kit СКАЛА_БАНК: токены, кнопки, категории, форма"
+               width="2560" height="1600" loading="lazy" decoding="async" />
+        </figure>
+
+        <article class="system-card system-card--03">
+          <div class="system-card__num">03</div>
+          <h3>Прозрачные условия:</h3>
+          <p>Выровняли форму заявки, прогресс-бар (50%) и карточки выгод в едином модульном ритме, снижая трение перед отправкой.</p>
+        </article>
+
+        <article class="system-card system-card--04">
+          <div class="system-card__num">04</div>
+          <h3>Готовность к развитию:</h3>
+          <p>Зафиксировали кнопки, поля и бейджи в компонентах — новые продукты и разделы можно подключать без потери консистентности.</p>
+        </article>
+
+      </div>
+      <!-- 6. До и после -->
+    <section class="before-after-section" id="before-after">
+      <h2>До и после</h2>
+      <figure class="case-figure case-figure--before-after">
+        <img src="assets\Skala.bank\5.png"
+             alt="Сравнение старого и нового сайта СКАЛА_БАНК"
+             width="2560" height="1600" loading="lazy" decoding="async" />
+      </figure>
+    </section>
+  </main>
+
+  <!-- нижняя навигация -->
+<footer class="case-nav case-nav--bottom">
+  <a href="index.html#projects" class="case-nav__btn case-nav__btn--wide">К проектам</a>
+  <a href="aegis-web.html" class="case-nav__btn case-nav__btn--wide case-nav__btn--orange">Дальше</a>
+</footer>
+
+</body>
+</html>
+<Style>
+/* css/case-skala.css */
+:root {
+  --bg: #000000;
+  --bg-soft: #080808;
+  --text: #ffffff;
+  --text-dim: #b3b3b3;
+  --accent-lime: #d4ff58;
+  --accent-orange: #ff5b04;
+  --accent-red: #e41e1e;
+  --radius: 20px;
+  --line: rgba(255, 255, 255, 0.16);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+html, body { max-width: 100%; }
+
+body.case-page {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Manrope", system-ui, -apple-system, sans-serif;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+
+.wrap {
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+/* ========================================
+   Top & Bottom Navigation
+======================================== */
+.case-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(0, 0, 0, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.case-nav__btn {
+  padding: 11px 26px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.case-nav__btn:hover {
+  border-color: var(--accent-lime);
+  color: var(--accent-lime);
+  transform: translateY(-1px);
+}
+
+.case-nav--bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+  position: static;
+  border-bottom: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 56px 24px 80px;
+  flex-wrap: nowrap;
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.case-nav__btn--wide {
+  min-width: 260px;
+  text-align: center;
+  padding: 16px 28px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.case-nav__btn--wide:hover {
+  border-color: var(--accent-lime);
+  color: var(--accent-lime);
+  transform: translateY(-1px);
+}
+
+/* Кнопка «Дальше» — лаймовая */
+.case-nav__btn--orange {
+  background: var(--accent-lime);
+  border-color: var(--accent-lime);
+  color: #000000;
+}
+
+.case-nav__btn--orange:hover {
+  background: #dfff5f;
+  border-color: #d4ff58;
+  color: #000000;
+}
+
+/* ========================================
+   Hero / Cover
+======================================== */
+.case-hero { padding: 56px 0 72px; }
+
+.case-hero h1 {
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0 0 28px;
+}
+
+.case-cover {
+  margin: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #000;
+}
+
+.case-cover img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ========================================
+   Product Problem
+======================================== */
+.case-center-section {
+  padding: 88px 0;
+  text-align: center;
+}
+
+.case-center-section h2 {
+  font-size: clamp(28px, 3.6vw, 40px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0 0 24px;
+}
+
+.case-center-section p {
+  margin: 0 auto;
+  max-width: 780px;
+  color: #d6d6dc;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+/* ========================================
+   Адаптивные картинки
+======================================== */
+.case-figure {
+  margin: 0;
+  width: 100%;
+}
+
+.case-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: var(--radius);
+}
+
+.case-figure--problem {
+  margin: clamp(24px, 4vw, 40px) auto 0;
+  max-width: 900px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.case-figure--problem img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: var(--radius);
+  margin: 0 auto;
+}
+
+/* ========================================
+   Процесс реализации
+======================================== */
+.process-section { padding: clamp(48px, 8vw, 80px) 0; }
+
+.process-section h2 {
+  font-size: clamp(24px, 3vw, 40px);
+  font-weight: 700;
+  text-align: center;
+  margin: 0 0 clamp(24px, 4vw, 40px);
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.process-card {
+  background: var(--bg-soft);
+  border: 1px solid #2a2a2a;
+  border-radius: var(--radius);
+  padding: clamp(20px, 2.5vw, 28px);
+}
+
+.process-card--accent {
+  background: var(--accent-red);
+  border-color: var(--accent-red);
+}
+
+.process-card--wide {
+  grid-column: 1 / -1;
+}
+
+.process-card__num {
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--accent-lime);
+  margin-bottom: 12px;
+}
+
+.process-card--accent .process-card__num { color: #ffffff; }
+
+.process-card h3 {
+  font-size: clamp(15px, 1.4vw, 18px);
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.process-card p {
+  margin: 0;
+  font-size: clamp(13px, 1.1vw, 15px);
+  line-height: 1.55;
+  color: var(--text-dim);
+}
+
+.process-card--accent p { color: rgba(255, 255, 255, .88); }
+
+/* ========================================
+   Сценарий / Система — общие заголовки
+======================================== */
+.scenario-section,
+.system-section {
+  padding: clamp(48px, 8vw, 80px) 0;
+}
+
+.scenario-section h2,
+.system-section h2 {
+  font-size: clamp(24px, 3vw, 40px);
+  font-weight: 700;
+  margin: 0 0 clamp(20px, 3vw, 32px);
+  text-align: center;
+}
+
+.scenario-subtitle,
+.system-subtitle {
+  max-width: 720px;
+  margin: 0 auto clamp(24px, 4vw, 40px);
+  text-align: center;
+  color: var(--text-dim);
+  font-size: clamp(13px, 1.1vw, 15px);
+  line-height: 1.6;
+}
+
+/* ========================================
+   Система, которая держит продукт
+======================================== */
+.system-section h2 { margin: 0 0 16px; }
+
+.system-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px 32px;
+  align-items: start;
+}
+
+.system-card {
+  background: #ffffff;
+  color: #111111;
+  border-radius: var(--radius);
+  padding: clamp(20px, 2.5vw, 28px);
+  max-width: 420px;
+  width: 100%;
+}
+
+.system-card__num {
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 12px;
+  color: #111111;
+}
+
+.system-card h3 {
+  font-size: clamp(15px, 1.4vw, 17px);
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.system-card p {
+  margin: 0;
+  font-size: clamp(13px, 1.1vw, 14px);
+  line-height: 1.55;
+  color: #444444;
+}
+
+.system-card--01 { grid-column: 2; grid-row: 1; justify-self: end; }
+.system-card--02 { grid-column: 1; grid-row: 2; justify-self: start; }
+
+.system-kit {
+  grid-column: 1 / -1;
+  grid-row: 3;
+  margin: 0;
+  width: 100%;
+}
+
+.system-kit img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: var(--radius);
+}
+
+.system-card--03 { grid-column: 2; grid-row: 4; justify-self: end; }
+.system-card--04 { grid-column: 1; grid-row: 5; justify-self: start; }
+
+/* ========================================
+   Responsive
+======================================== */
+@media (max-width: 900px) {
+  .process-grid { grid-template-columns: 1fr; }
+  .process-card--wide { grid-column: auto; }
+
+  .system-layout { grid-template-columns: 1fr; gap: 16px; }
+  .system-card--01,
+  .system-card--02,
+  .system-card--03,
+  .system-card--04 {
+    grid-column: auto;
+    grid-row: auto;
+    justify-self: stretch;
+    max-width: 100%;
+  }
+  .system-kit { grid-column: auto; grid-row: auto; }
+}
+
+@media (max-width: 800px) {
+  .wrap {
+    width: min(1180px, calc(100% - 32px));
+  }
+
+  .case-nav--bottom {
+    flex-direction: column;
+    gap: 14px;
+    padding: 40px 16px 56px;
+  }
+  .case-nav__btn--wide {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .case-cover,
+  .case-figure img,
+  .case-figure--problem img { border-radius: 14px; }
+}
+
+/* ========================================
+   До и после
+======================================== */
+.before-after-section {
+  padding: clamp(48px, 8vw, 80px) 0;
+}
+
+.before-after-section h2 {
+  font-size: clamp(24px, 3vw, 40px);
+  font-weight: 700;
+  text-align: center;
+  margin: 0 0 clamp(24px, 4vw, 40px);
+}
+
+.case-figure--before-after {
+  margin: 0 auto;
+  width: 100%;
+}
+
+.case-figure--before-after img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: var(--radius);
+}
+
+</Style>
+</body>
+</html>

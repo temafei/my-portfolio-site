@@ -1,0 +1,598 @@
+/* ========================================
+   1. ROOT VARIABLES
+======================================== */
+:root {
+  color-scheme: dark;
+
+  --bg: #080808;
+  --panel: #111;
+  --text: #f4f4f4;
+  --muted: #a5a5a5;
+  --line: #292929;
+  --accent: #d4ff58;
+
+  --max: 1180px;
+}
+
+/* ========================================
+   2. GLOBAL STYLES
+======================================== */
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Manrope, Inter, Arial, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.wrap {
+  width: min(var(--max), calc(100% - 48px));
+  margin: auto;
+}
+
+/* ========================================
+   3. NAVIGATION
+======================================== */
+/* Шапка на всю ширину, липкая, с блюром */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  background: rgba(8, 8, 8, 0.82);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid #1d1d1d;
+}
+
+/* Внутренний контейнер — та же ширина, что и .wrap */
+.nav-inner {
+  position: relative;
+  height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.brand {
+  font-weight: 800;
+  letter-spacing: -.04em;
+}
+
+.navlinks {
+  display: flex;
+  gap: 32px;
+  color: #c7c7c7;
+  font-size: 13px;
+}
+
+.navlinks a:hover,
+.textlink:hover {
+  color: var(--accent);
+}
+
+.pill {
+  border: 1px solid #555;
+  border-radius: 99px;
+  padding: 12px 18px;
+  font-size: 13px;
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  transition: border-color .2s ease, color .2s ease;
+}
+
+.pill:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Бургер по умолчанию скрыт */
+.burger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: 1px solid #333;
+  border-radius: 10px;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.burger span {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background: #fff;
+  border-radius: 2px;
+  transition: transform .2s, opacity .2s;
+}
+
+/* ========================================
+   4. HERO SECTION
+======================================== */
+.hero {
+  padding: 105px 0 100px;
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 50px;
+  align-items: center;
+  min-height: 570px;
+}
+
+.eyebrow {
+  font-size: 13px;
+  color: var(--muted);
+  letter-spacing: .04em;
+}
+
+.hero h1 {
+  font-size: clamp(48px, 7vw, 88px);
+  line-height: .98;
+  letter-spacing: -.065em;
+  margin: 20px 0 26px;
+  max-width: 720px;
+}
+
+.lead {
+  font-size: clamp(18px, 2vw, 22px);
+  line-height: 1.5;
+  color: #bdbdbd;
+  max-width: 520px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  margin-top: 34px;
+}
+
+.primary {
+  background: var(--accent);
+  color: #080808;
+  border-radius: 99px;
+  padding: 16px 23px;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.textlink {
+  font-size: 14px;
+  color: #ddd;
+}
+
+.portrait {
+  justify-self: end;
+  width: 76px;
+  height: 76px;
+  aspect-ratio: 1;
+  border: 1px solid #343434;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #151515;
+  transform: none;
+}
+
+.portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  image-rendering: auto;
+}
+
+/* ========================================
+   5. PROJECTS
+======================================== */
+.section {
+  padding: 60px 0 84px;
+}
+
+.sectionhead {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.sectionhead h2,
+.about h2,
+.contact h2 {
+  font-size: clamp(32px, 4vw, 48px);
+  letter-spacing: -.05em;
+  margin: 10px 0 0;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.project {
+  border: 1px solid #303030;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #0d0d0d;
+  transition: transform .25s, border-color .25s;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+  border-color: #777;
+}
+
+.thumb {
+  height: 300px;
+  background: #111;
+  overflow: hidden;
+  padding: 0;
+  display: block;
+}
+
+.thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0;
+}
+
+.projectinfo {
+  padding: 18px 18px 20px;
+  border-top: 1px solid #262626;
+}
+
+.projectinfo h3 {
+  margin: 0 0 5px;
+  font-size: 19px;
+}
+
+.projectinfo p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* ========================================
+   6. ABOUT SECTION
+======================================== */
+.aboutgrid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 55px;
+  border-top: 1px solid var(--line);
+  padding-top: 55px;
+  margin-bottom: 40px;
+}
+
+.about p {
+  max-width: 650px;
+  color: #c3c3c3;
+  line-height: 1.75;
+  margin: 0 0 18px;
+}
+
+.about p:last-child { margin-bottom: 0; }
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.chip {
+  padding: 11px 16px;
+  border: 1px solid #333;
+  border-radius: 99px;
+  color: #ddd;
+  font-size: 13px;
+}
+
+/* ========================================
+   7. EXPERIENCE & TOOLS
+======================================== */
+.experience {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px 50px;
+  padding: 56px 0;
+}
+
+.experience h3 {
+  margin: 0 0 18px;
+  font-size: 21px;
+}
+
+.experience p {
+  color: #bcbcbc;
+  line-height: 1.7;
+  margin: 0 0 14px;
+}
+
+.experience p:last-child { margin-bottom: 0; }
+
+.tools {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.tool {
+  padding: 18px 20px;
+  border: 1px solid #333;
+  border-radius: 14px;
+  min-width: 120px;
+}
+
+.tool b {
+  display: block;
+  font-size: 18px;
+}
+
+.tool span {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Кнопка «Скачать полное резюме» */
+.resume-download {
+  margin-top: 36px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.resume-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 22px;
+  border-radius: 12px;
+  border: 1px solid #333;
+  background: transparent;
+  color: #f4f4f4;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color .2s ease, color .2s ease, background .2s ease, transform .2s ease;
+}
+
+.resume-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  transform: translateY(-1px);
+}
+
+/* ========================================
+   8. PROJECT CASES
+======================================== */
+.case {
+  padding: 80px 0;
+  border-top: 1px solid var(--line);
+}
+
+.case h2 {
+  font-size: clamp(30px, 4vw, 46px);
+  letter-spacing: -.04em;
+  margin: 10px 0;
+}
+
+.caseintro {
+  color: var(--muted);
+  max-width: 650px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.casevisual {
+  background: #101010;
+  border: 1px solid #292929;
+  border-radius: 18px;
+  padding: 24px;
+  display: flex;
+  justify-content: center;
+}
+
+.casevisual img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  max-height: 1600px;
+  object-fit: contain;
+}
+
+/* ========================================
+   9. CONTACTS
+======================================== */
+.contact {
+  padding: 85px 0 65px;
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.contact p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.contactlinks {
+  display: grid;
+  gap: 12px;
+}
+
+.contactlinks a {
+  padding: 18px 20px;
+  border: 1px solid #333;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  transition: border-color .35s ease, color .35s ease, background .35s ease;
+}
+
+.contactlinks a:hover {
+  border-color: var(--accent);
+}
+
+
+/* ========================================
+   10. FOOTER
+======================================== */
+footer {
+  border-top: 1px solid #262626;
+  padding: 24px 0 35px;
+  display: flex;
+  justify-content: space-between;
+  color: #8f8f8f;
+  font-size: 12px;
+}
+
+.footername {
+  color: #eee;
+  font-weight: 700;
+}
+
+/* ========================================
+   11. RESPONSIVE DESIGN
+======================================== */
+@media (max-width: 800px) {
+
+  /* Бургер показываем */
+  .burger { display: flex; }
+
+  /* Шапка остаётся липкой и на мобилке */
+  .nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .nav-inner {
+    position: relative;
+    height: 64px;
+    justify-content: flex-start;
+    gap: 12px;
+  }
+
+  .brand { order: 1; }
+  .burger { order: 2; }
+  .pill {
+    order: 3;
+    margin-left: auto;   /* кнопка «Написать мне» уходит вправо */
+  }
+
+  /* Выпадающее меню под шапкой */
+  .navlinks {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    background: rgba(8, 8, 8, 0.98);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid #1d1d1d;
+    border-bottom: 1px solid #1d1d1d;
+    padding: 8px 24px 16px;
+    z-index: 50;
+  }
+
+  .navlinks.is-open { display: flex; }
+
+  .navlinks a {
+    padding: 14px 0;
+    border-bottom: 1px solid #1a1a1a;
+    font-size: 15px;
+  }
+
+  .navlinks a:last-child { border-bottom: none; }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 75px 0;
+    gap: 35px;
+  }
+
+  .portrait {
+    justify-self: start;
+    width: 64px;
+    height: 64px;
+    grid-row: 1;
+  }
+
+  .hero h1 {
+    font-size: clamp(48px, 12vw, 72px);
+  }
+
+  .projects {
+    grid-template-columns: 1fr;
+  }
+
+  .thumb {
+    height: 360px;
+  }
+
+  .aboutgrid,
+  .experience,
+  .contact {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .experience {
+    padding: 40px 0;
+    gap: 32px;
+  }
+
+  .aboutgrid {
+    margin-bottom: 28px;
+  }
+
+  .section {
+    padding: 48px 0 60px;
+  }
+
+  .case {
+    padding: 55px 0;
+  }
+
+  .casevisual {
+    padding: 10px;
+  }
+
+  .wrap {
+    width: min(var(--max), calc(100% - 32px));
+  }
+
+  footer {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .resume-download {
+    margin-top: 28px;
+  }
+
+  .resume-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

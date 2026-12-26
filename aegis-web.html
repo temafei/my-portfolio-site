@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aegis VPN — веб-сайт | Тимофей Мамарасулов</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/case-aegis-app.css?v=2" />
+  <link rel="stylesheet" href="css/case-aegis-web.css?v=1" />
+</head>
+<body class="case-page">
+
+  <!-- Верхняя навигация -->
+  <header class="case-nav">
+    <a href="index.html" class="case-nav__btn">← К главной</a>
+    <a href="aegis-app.html" class="case-nav__btn">Дальше →</a>
+  </header>
+
+  <main class="wrap">
+
+    <!-- 1. Обложка -->
+    <section class="case-hero">
+      <h1>Aegis VPN — веб-сайт</h1>
+      <figure class="case-cover">
+        <img src="assets\Обложки\Аегис_впн_веб.jpeg"
+             alt="Обложка кейса Сайт Aegis-VPN"
+             width="2400" height="1600" loading="eager" decoding="async" />
+      </figure>
+    </section>
+
+    <!-- 2. Продуктовая проблема -->
+    <section class="problem-split" id="problem">
+      <div class="problem-split__text">
+        <h2>Продуктовая проблема</h2>
+        <p>
+          В старой версии сайта ключевая выгода и сценарий подключения терялись:
+          фиолетовый фон отвлекал от контента, тарифы были поданы как два разрозненных блока,
+          а метрики доверия и быстрый выбор платформы не считывались с первого экрана.
+          Задача редизайна — пересобрать архитектуру под реальный выбор тарифа и скачивания:
+          вынести цену и метрики (200 K+, 40+, 4+) в герой, разделить тарифы на понятную сетку
+          и усилить доверие через акции и скачивание под конкретные ОС.
+        </p>
+      </div>
+      <figure class="problem-split__media">
+        <img src="assets\aegis-web\root.png"
+             alt="Макет старого сайта Aegis-VPN"
+             width="1600" height="1200" loading="lazy" decoding="async" />
+      </figure>
+    </section>
+
+    <!-- 3. Процесс реализации -->
+    <section class="process-section" id="process">
+      <h2>Процесс реализации</h2>
+
+      <div class="process-grid">
+        <article class="process-card process-card--wide">
+          <div class="process-card__num">01</div>
+          <h3>Главная страница</h3>
+          <p>Перенесли оффер, цену (200 ₽/мес), кнопку CTA и ключевые метрики в первый экран, чтобы пользователь за секунды понимал ценность продукта без долгого скролла.</p>
+        </article>
+
+        <article class="process-card">
+          <div class="process-card__num">02</div>
+          <h3>Тарифы</h3>
+          <p>Заменили пару карточек на трёхколоночную сетку (Free, Standart, Premium) с явным акцентом на бесплатный старт и прозрачной разницей в цене.</p>
+        </article>
+
+        <article class="process-card">
+          <div class="process-card__num">03</div>
+          <h3>Платформа</h3>
+          <p>Развели нативные версии под iPhone, Windows и Android и выделили сценарий установки браузерного расширения.</p>
+        </article>
+
+        <article class="process-card">
+          <div class="process-card__num">04</div>
+          <h3>Акции</h3>
+          <p>Переупаковали промо и спецпредложения в единые карточки с чётким триггером и быстрым переходом.</p>
+        </article>
+
+        <article class="process-card">
+          <div class="process-card__num">05</div>
+          <h3>Визуальная система</h3>
+          <p>Брали визуальный шум старого фона, закрепили тёмный контраст, кислотно-лаймовый акцент и единый ритм секций.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Тарифы под любые задачи -->
+    <section class="pricing-section" id="pricing">
+      <h2>Тарифы под любые задачи</h2>
+
+      <div class="pricing-carousel" aria-label="Тарифы Aegis VPN">
+        <button class="pricing-carousel__arrow pricing-carousel__arrow--prev" type="button" aria-label="Предыдущий тариф">‹</button>
+
+        <div class="pricing-grid" id="pricing-track">
+          <article class="price-card price-card--free">
+            <h3>Aegis<br />Free</h3>
+            <div class="price-card__price">0 <span>₽/мес</span></div>
+            <p>Базовый доступ для знакомства с сервисом и безопасного веб-серфинга.</p>
+            <a class="price-card__btn" href="#">Попробовать <span>→</span></a>
+          </article>
+
+          <article class="price-card">
+            <h3>Aegis<br />Premium</h3>
+            <div class="price-card__price">325 <span>₽/мес</span></div>
+            <p>Максимальная скорость, выделенные серверы для 4K-стриминга и защита всех устройств.</p>
+            <a class="price-card__btn" href="#">Попробовать <span>→</span></a>
+          </article>
+
+          <article class="price-card">
+            <h3>Aegis<br />Standart</h3>
+            <div class="price-card__price">200 <span>₽/мес</span></div>
+            <p>Классический VPN с высоким уровнем приватности и сменой регионов.</p>
+            <a class="price-card__btn" href="#">Попробовать <span>→</span></a>
+          </article>
+        </div>
+
+        <button class="pricing-carousel__arrow pricing-carousel__arrow--next" type="button" aria-label="Следующий тариф">›</button>
+      </div>
+
+      <div class="pricing-carousel__dots" id="pricing-dots" aria-hidden="true"></div>
+
+      <p class="pricing-note">
+        Начните с бесплатного доступа, чтобы проверить скорость и стабильность соединения,
+        или выберите платный план с расширенным выбором локаций и максимальной пропускной
+        способностью. Переключиться между тарифами можно в любой момент.
+      </p>
+    </section>
+
+    <!-- 5. Скачивание и расширение -->
+    <section class="download-section" id="download">
+      <div class="download-grid">
+        <figure class="download-media">
+          <img src="assets\aegis-web\Frame 5402.png"
+               alt="Блоки скачивания и расширения Aegis-VPN"
+               width="1600" height="1200" loading="lazy" decoding="async" />
+        </figure>
+        <div class="download-text">
+          <h2>Скачивание<br />и расширение</h2>
+          <p>
+            Развели сценарии установки под iPhone, Windows и Android и вынесли браузерное
+            расширение в отдельный акцент. Пользователю не нужно искать нужную сборку в меню —
+            платформа «выбирается» в один клик.
+          </p>
+        </div>
+      </div>
+
+      <div class="download-grid download-grid--reverse">
+        <div class="download-text">
+          <h2>Упаковали<br />спецпредложения</h2>
+          <p>
+            (-50%, новые локации, скидки) в единый карточный формат с понятным триггером.
+            Блок работает на удержание и дожим до перехода на платные тарифы без визуального шума.
+          </p>
+        </div>
+        <figure class="download-media">
+          <img src="assets\aegis-web\Frame 5657.png"
+               alt="Блок спецпредложений Aegis-VPN"
+               width="1600" height="1200" loading="lazy" decoding="async" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- 6. Итоговый макет -->
+    <section class="final-layout-section" id="layout">
+      <h2>Итоговый макет и архитектура страницы</h2>
+      <figure class="case-figure">
+        <img src="assets\aegis-web\Group 44.png"
+             alt="Итоговый макет страницы Aegis-VPN"
+             width="2560" height="5400" loading="lazy" decoding="async" />
+      </figure>
+
+      <h2 class="final-layout-heading">Цельный сценарий от первого экрана до футера</h2>
+      <p class="final-layout-note">
+        Развёртка показывает, как все решения собираются в единую систему: герой с ценой
+        и метриками, трёхколоночные тарифы, скачивание под платформы, промо-карточки и навигация
+        работают в одном ритме без провалов по контрасту. За счёт этого сайт масштабируется под
+        новые акции и сервисы без перестройки сетки.
+      </p>
+    </section>
+
+    <!-- 7. Промо и механики удержания -->
+    <section class="promo-section" id="promo">
+      <h2>Промо и механики удержания</h2>
+
+      <div class="promo-grid">
+        <article class="promo-card">
+          <figure>
+            <img src="assets\aegis-web\Frame 5423.png" alt="Промо -50% на Aegis Premium" width="1200" height="1500" loading="lazy" decoding="async" />
+          </figure>
+          <div class="promo-card__text">
+            <h3>Свитч-оффер на боль конкурентов</h3>
+            <p>Бьём в частый сценарий отвала: пользователь уже заплатил за сервис, но он перестал работать. Скидка 50% на Premium снижает барьер перехода и забирает аудиторию в момент разочарования.</p>
+          </div>
+        </article>
+
+        <article class="promo-card promo-card--reverse">
+          <div class="promo-card__text">
+            <h3>Расширение географии как апселл</h3>
+            <p>Визуальный ряд флагов сразу считывается как рост ценности подписки. Карточка переводит тех, кому хватает базы, в платный сегмент за счёт выбора регионов и дополнительных возможностей.</p>
+          </div>
+          <figure>
+            <img src="assets\aegis-web\Frame 5433.png" alt="Промо новые локации Aegis Premium" width="1200" height="1500" loading="lazy" decoding="async" />
+          </figure>
+        </article>
+
+        <article class="promo-card">
+          <figure>
+            <img src="assets\aegis-web\Frame 5438.png" alt="Промо скидка за баллы ЕГЭ" width="1200" height="1500" loading="lazy" decoding="async" />
+          </figure>
+          <div class="promo-card__text">
+            <h3>Ситуативный триггер под аудиторию</h3>
+            <p>Игровой акцент и привязка к баллам ЕГЭ создают повод поделиться ссылкой и повышают вовлечение. Механика работает как мягкий промо-вход без агрессивных баннеров.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 8. До и после -->
+    <section class="before-after-section" id="before-after">
+      <h2>До и после</h2>
+      <figure class="case-figure">
+        <img src="assets\aegis-web\Group 46.png"
+             alt="Сравнение старого и нового сайта Aegis-VPN"
+             width="2560" height="5400" loading="lazy" decoding="async" />
+      </figure>
+    </section>
+
+  </main>
+
+  <!-- Нижняя навигация -->
+  <footer class="case-nav case-nav--bottom">
+    <a href="index.html#projects" class="case-nav__btn case-nav__btn--wide">К проектам</a>
+    <a href="aegis-app.html" class="case-nav__btn case-nav__btn--wide case-nav__btn--orange">Дальше</a>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const track = document.getElementById('pricing-track');
+      const dotsWrap = document.getElementById('pricing-dots');
+      if (!track || !dotsWrap) return;
+
+      const cards = Array.from(track.querySelectorAll('.price-card'));
+      const prevBtn = document.querySelector('.pricing-carousel__arrow--prev');
+      const nextBtn = document.querySelector('.pricing-carousel__arrow--next');
+      if (!cards.length) return;
+
+      cards.forEach((_, i) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.addEventListener('click', () => scrollToIndex(i));
+        dotsWrap.appendChild(dot);
+      });
+      const dots = Array.from(dotsWrap.children);
+
+      const cardStep = () => cards[0].getBoundingClientRect().width + 16;
+
+      const smoothScrollTo = (el, targetLeft, duration = 500) => {
+        const startLeft = el.scrollLeft;
+        const distance = targetLeft - startLeft;
+        const startTime = performance.now();
+
+        const ease = (t) =>
+          t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+
+        const step = (now) => {
+          const elapsed = now - startTime;
+          const t = Math.min(1, elapsed / duration);
+          el.scrollLeft = startLeft + distance * ease(t);
+          if (t < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      };
+
+      const scrollToIndex = (idx) => {
+        const clamped = Math.max(0, Math.min(cards.length - 1, idx));
+        const target = clamped * cardStep();
+        smoothScrollTo(track, target);
+      };
+
+      const updateState = () => {
+        const maxScroll = track.scrollWidth - track.clientWidth - 2;
+        if (prevBtn) prevBtn.disabled = track.scrollLeft <= 2;
+        if (nextBtn) nextBtn.disabled = track.scrollLeft >= maxScroll;
+
+        const step = cardStep();
+        const idx = Math.round(track.scrollLeft / step);
+        dots.forEach((d, i) => d.classList.toggle('is-active', i === idx));
+      };
+
+      if (prevBtn) prevBtn.addEventListener('click', () => {
+        scrollToIndex(Math.round(track.scrollLeft / cardStep()) - 1);
+      });
+      if (nextBtn) nextBtn.addEventListener('click', () => {
+        scrollToIndex(Math.round(track.scrollLeft / cardStep()) + 1);
+      });
+
+      track.addEventListener('scroll', () => {
+        window.requestAnimationFrame(updateState);
+      }, { passive: true });
+
+      window.addEventListener('resize', updateState);
+      updateState();
+    });
+  </script>
+
+</body>
+</html>
+
+<Style>
+  /* ========================================
+   Aegis VPN — Web Case Study
+======================================== */
+
+:root {
+  --bg: #000000;
+  --surface: #0b0b0c;
+  --text: #f5f5f7;
+  --muted: #b3b3b8;
+  --line: rgba(255, 255, 255, 0.16);
+  --blue: #4f2bff;
+  --orange: #ff5b04;
+  --lime: #d4ff58;
+  --max: 1180px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body.case-page {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Manrope", system-ui, -apple-system, sans-serif;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+
+.wrap {
+  width: min(var(--max), calc(100% - 48px));
+  margin: 0 auto;
+}
+
+/* ========================================
+   Top & Bottom Navigation
+======================================== */
+.case-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(0, 0, 0, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.case-nav__btn {
+  padding: 11px 26px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.case-nav__btn:hover {
+  border-color: var(--lime);
+  color: var(--lime);
+  transform: translateY(-1px);
+}
+
+.case-nav--bottom {
+  position: static;
+  border-bottom: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  justify-content: center;
+  gap: 28px;
+  padding: 56px 24px 80px;
+}
+
+.case-nav__btn--wide {
+  min-width: 260px;
+  text-align: center;
+  padding: 16px 28px;
+  border-radius: 12px;
+  font-size: 15px;
+}
+
+.case-nav__btn--orange {
+  background: var(--lime);
+  border-color: var(--lime);
+  color: #000000;
+}
+
+.case-nav__btn--orange:hover {
+  background: #dfff5f;       
+  border-color: #e6ff85;
+  color: #000000;
+}
+
+/* ========================================
+   Hero / Cover
+======================================== */
+.case-hero { padding: 56px 0 72px; }
+
+.case-hero h1 {
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0 0 28px;
+}
+
+.case-cover {
+  margin: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #000;
+}
+
+.case-cover img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ========================================
+   Problem split
+======================================== */
+.problem-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  padding: 88px 0;
+}
+
+.problem-split__text h2 {
+  font-size: clamp(28px, 3.6vw, 40px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0 0 24px;
+}
+
+.problem-split__text p {
+  color: #d6d6dc;
+  font-size: 16px;
+  line-height: 1.65;
+  margin: 0;
+  max-width: 560px;
+}
+
+.problem-split__media { margin: 0; }
+.problem-split__media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+/* ========================================
+   Процесс реализации
+======================================== */
+.process-section { padding: 72px 0 96px; }
+
+.process-section h2 {
+  font-size: clamp(28px, 3.6vw, 40px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0 0 48px;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.process-card {
+  background: #0b0b0c;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  padding: 28px;
+}
+
+.process-card--wide { grid-column: 1 / -1; }
+
+.process-card__num {
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--text);
+  margin-bottom: 12px;
+}
+
+.process-card h3 {
+  font-size: clamp(15px, 1.4vw, 18px);
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.process-card p {
+  margin: 0;
+  font-size: clamp(13px, 1.1vw, 15px);
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+/* ========================================
+   Тарифы: десктоп — сетка, мобилка — карусель
+======================================== */
+.pricing-section { padding: 72px 0 96px; }
+
+.pricing-section h2 {
+  font-size: clamp(28px, 3.6vw, 40px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0 0 48px;
+}
+
+/* Десктоп */
+.pricing-carousel {
+  position: relative;
+  display: block;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.pricing-carousel__arrow,
+.pricing-carousel__dots { display: none; }
+
+.price-card {
+  background: #0b0b0b;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  min-height: 380px;
+}
+
+.price-card h3 {
+  font-size: clamp(22px, 2vw, 28px);
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0 0 32px;
+}
+
+.price-card__price {
+  font-size: clamp(34px, 3.2vw, 44px);
+  font-weight: 600;
+  line-height: 1;
+  margin-bottom: 24px;
+}
+
+.price-card__price span {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.price-card p {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--muted);
+  margin: 0 0 24px;
+}
+
+.price-card__btn {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 20px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #000000;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.price-card--free {
+  background: var(--lime);
+  border-color: var(--lime);
+  color: #000000;
+}
+
+.price-card--free h3 { color: #000000; }
+.price-card--free p { color: rgba(0,0,0,.72); }
+.price-card--free .price-card__price span { color: rgba(0,0,0,.72); }
+.price-card--free .price-card__btn {
+  background: #000000;
+  color: var(--lime);
+}
+
+.pricing-note {
+  margin: 32px 0 0;
+  max-width: 560px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+/* Мобилка: карусель */
+@media (max-width: 900px) {
+  .pricing-carousel {
+    display: grid;
+    grid-template-columns: 44px 1fr 44px;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .pricing-grid {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding-bottom: 8px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    scroll-snap-type: none;
+    min-width: 0;
+  }
+  .pricing-grid::-webkit-scrollbar { display: none; }
+
+  .pricing-grid .price-card {
+    flex: 0 0 100%;
+    width: 100%;
+    box-sizing: border-box;
+    scroll-snap-align: none;
+    min-height: auto;
+  }
+
+  .pricing-carousel__arrow {
+    display: inline-flex;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    background: #000;
+    color: #fff;
+    font-size: 22px;
+    line-height: 1;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: border-color .2s, color .2s, opacity .2s;
+  }
+  .pricing-carousel__arrow:hover {
+    border-color: var(--lime);
+    color: var(--lime);
+  }
+  .pricing-carousel__arrow:disabled {
+    opacity: .3;
+    cursor: default;
+  }
+
+  .pricing-carousel__dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin: 18px 0 0;
+  }
+  .pricing-carousel__dots button {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: none;
+    padding: 0;
+    background: rgba(255, 255, 255, 0.25);
+    cursor: pointer;
+    transition: background .2s, transform .2s;
+  }
+  .pricing-carousel__dots button.is-active {
+    background: var(--lime);
+    transform: scale(1.25);
+  }
+}
+
+/* ========================================
+   Скачивание и расширение
+======================================== */
+.download-section { padding: 72px 0 96px; }
+
+.download-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 48px;
+  align-items: center;
+  margin-bottom: 72px;
+}
+
+.download-grid--reverse { grid-template-columns: .9fr 1.1fr; }
+
+.download-media { margin: 0; }
+.download-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+.download-text h2 {
+  font-size: clamp(28px, 3.6vw, 40px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin: 0 0 24px;
+}
+
+.download-text p {
+  margin: 0;
+  max-width: 480px;
+  color: #d6d6dc;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+/* ========================================
+   Итоговый макет
+======================================== */
+.final-layout-section { padding: 72px 0 96px; }
+
+.final-layout-section h2 {
+  font-size: clamp(28px, 3.6vw, 40px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0 0 48px;
+  max-width: 720px;
+}
+
+.case-figure { margin: 0; width: 100%; }
+.case-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 20px;
+}
+
+.final-layout-section .final-layout-heading {
+  width: 100%;
+  max-width: 720px;
+  margin: 96px auto 28px;
+  padding: 0;
+  text-align: center;
+  font-size: clamp(28px, 3.6vw, 40px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.final-layout-note {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+/* ========================================
+   Промо и механики удержания
+======================================== */
+.promo-section { padding: 72px 0 96px; }
+
+.promo-section h2 {
+  font-size: clamp(28px, 3.6vw, 40px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0 0 64px;
+  max-width: 520px;
+  line-height: 1.15;
+}
+
+.promo-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 88px;
+}
+
+.promo-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.promo-card figure            { order: 1; margin: 0; }
+.promo-card .promo-card__text { order: 2; }
+
+.promo-card--reverse .promo-card__text {
+  order: 1;
+  justify-self: start;
+}
+.promo-card--reverse figure {
+  order: 2;
+  justify-self: end;
+  margin: 0;
+}
+
+.promo-card figure img {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  border-radius: 18px;
+}
+
+.promo-card__text h3 {
+  font-size: clamp(22px, 2.4vw, 28px);
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0 0 18px;
+}
+
+.promo-card__text p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.65;
+  max-width: 420px;
+}
+
+/* ========================================
+   До и после
+======================================== */
+.before-after-section { padding: 72px 0 96px; }
+
+.before-after-section h2 {
+  font-size: clamp(28px, 3.6vw, 40px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  text-align: center;
+  margin: 0 0 48px;
+}
+
+/* ========================================
+   Responsive
+======================================== */
+@media (max-width: 900px) {
+  .process-grid { grid-template-columns: 1fr; }
+  .process-card--wide { grid-column: auto; }
+
+  .problem-split,
+  .download-grid,
+  .download-grid--reverse {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .download-grid .download-media,
+  .download-grid--reverse .download-media { order: 1; }
+  .download-grid .download-text,
+  .download-grid--reverse .download-text { order: 2; }
+
+  .promo-grid { gap: 56px; }
+
+  .promo-card {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .promo-card figure,
+  .promo-card .promo-card__text,
+  .promo-card--reverse .promo-card__text,
+  .promo-card--reverse figure { justify-self: stretch; }
+
+  .promo-card figure            { order: 1; }
+  .promo-card .promo-card__text { order: 2; }
+  .promo-card--reverse figure   { order: 1; }
+  .promo-card--reverse .promo-card__text { order: 2; }
+
+  .promo-card figure img { max-width: 100%; }
+  .promo-card figure { margin-bottom: 8px; }
+}
+
+@media (max-width: 800px) {
+
+.wrap { width: min(var(--max), calc(100% - 32px)); }
+
+  .case-nav--bottom {
+    flex-direction: column;
+    gap: 14px;
+    padding: 40px 16px 56px;
+  }
+  .case-nav__btn--wide { width: 100%; min-width: 0; }
+
+  .problem-split,
+  .process-section,
+  .pricing-section,
+  .download-section,
+  .final-layout-section,
+  .promo-section,
+  .before-after-section {
+    padding: 56px 0;
+  }
+
+  .final-layout-section .final-layout-heading {
+    margin: 56px auto
+  }
+
+}
+  
+</Style>
