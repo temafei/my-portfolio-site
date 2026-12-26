@@ -88,6 +88,8 @@ a {
   display: inline-flex;
   gap: 12px;
   align-items: center;
+  white-space: nowrap;      /* текст и стрелка не переносятся */
+  flex-wrap: nowrap;        /* элементы внутри — в одну строку */
   transition: border-color .2s ease, color .2s ease;
 }
 
